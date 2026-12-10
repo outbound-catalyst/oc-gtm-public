@@ -1,0 +1,11 @@
+deal_id,account_name,gtm_motion,industry,employee_count,country,lost_month,stage_lost,loss_reason
+L001,Lys Bouwbedrijf,high touch,Specialist contractor,900,BE,2026-06,Discovery,Group IT chose an ERP module
+L002,Kaai Infra,high touch,Infra,40,BE,2026-02,Demo,Price
+L003,Dijle Wegenbouw,high touch,Infra,600,BE,2026-01,Discovery,Group IT chose an ERP module
+L004,Scheldt Aannemingen,low touch,Residential builder,1500,BE,2026-04,Discovery,Price
+L005,Sambre Aannemingen,low touch,Infra,40,BE,2026-03,Discovery,Group IT chose an ERP module
+L006,Kanaal Construct,low touch,Installer,15,BE,2026-10,Discovery,Group IT chose an ERP module
+L007,Kempen Infra,low touch,Equipment rental,600,NL,2026-07,Proposal,No owner for equipment
+L008,Brabo Projects,low touch,General contractor,1500,NL,2026-01,Discovery,Group IT chose an ERP module
+L009,Nete Bouwbedrijf,low touch,Equipment rental,40,NL,2026-10,Discovery,"Single site, no need"
+L010,Hoeve Bouw,low touch,General contractor,1500,NL,2026-07,Proposal,Went quiet after demo

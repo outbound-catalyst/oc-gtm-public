@@ -1,0 +1,7 @@
+# your own data and results stay local
+data/mine/
+out/
+*.db
+.env
+__pycache__/
+.DS_Store

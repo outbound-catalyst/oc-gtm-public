@@ -1,0 +1,15 @@
+{
+  "motion": "high touch",
+  "confidence": "hypothesis (14 best accounts, under 20)",
+  "situation": [
+    {"field": "industry", "in": ["General contractor", "Infra", "Specialist contractor", "Equipment rental"]},
+    {"field": "employee_count", "min": 100, "max": 499}
+  ],
+  "evidence": [
+    {"field": "signals", "contains_any": ["multi-site", "hiring fleet manager", "new site opened", "safety audit"]}
+  ],
+  "tier3": [
+    {"field": "industry", "in": ["General contractor", "Infra", "Specialist contractor", "Equipment rental"]},
+    {"field": "employee_count", "min": 50, "max": 1500}
+  ]
+}
