@@ -6,10 +6,11 @@ Built for the **Reinventing Go-to-Market with AI** deep dive in Brussels (11 Dec
 
 ## What it does
 
-Five steps, each one a Claude Code skill you can call in plain language:
+Six steps, each one a Claude Code skill you can call in plain language:
 
 | Step | Skill | You ask | You get |
 |---|---|---|---|
+| 0 | `crm-import` | "Pull our customers from HubSpot" | customers.csv and lost_deals.csv filled from the CRM, plus the fields still missing |
 | 1 | `best-customers` | "Who are our best customers?" | Best, Retained, Bad fit per motion, the traits that separate them, tier rules |
 | 2 | `market-map` | "Map the market for these tier rules" | Every company in your market in one table, from open data |
 | 3 | `fit-tiers` | "Tier the market" | Tier 1, 2, 3 per account, with the reason |
@@ -29,7 +30,10 @@ Nothing gets sent anywhere. The kit builds the list, the rules and the messaging
    ```
 3. Try it on the example data first (a made-up company, no real customers):
    > "Run the best-customers skill on data/example"
-4. Then copy the templates and fill in your own:
+4. Then use your own data. Either connect your CRM and ask:
+   > "Pull our customers from HubSpot"
+
+   or copy the templates and fill them in:
    ```sh
    mkdir -p data/mine
    cp data/templates/*.csv data/mine/
@@ -75,7 +79,7 @@ Leave cells blank when you don't know. Don't fill them with averages or what you
 
 ```
 CLAUDE.md                  rules the agent follows in this repo
-.claude/skills/            the five skills
+.claude/skills/            the six skills
 data/templates/            empty CSVs with the right columns
 data/example/              a fictional company to practise on
 scripts/                   load data, tier the market, find warm paths
